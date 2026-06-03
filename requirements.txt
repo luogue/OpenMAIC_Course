@@ -1,0 +1,8 @@
+# OpenMAIC LangGraph 多智能体系统依赖
+langchain==0.2.14
+langchain-community==0.2.12
+langgraph==0.1.22
+chromadb==0.5.5
+pypdf==5.0.0
+dashscope==1.14.0
+python-dotenv==1.0.1

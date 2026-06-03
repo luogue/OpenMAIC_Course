@@ -47,6 +47,33 @@ yarn-error.log*
 .env*
 !.env.example
 
+# API Keys and sensitive configurations
+.env.local
+.env.production
+.env.development
+*.local.key
+secrets.json
+credentials.json
+
+# Chroma vector database
+/chroma_db
+/chroma_db/*
+*.chroma
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Generated course outputs
+course_output.json
+*.course.json
+classroom-*.json
+test-*.json
+
 # server provider config (contains API keys)
 server-providers.yml
 server-providers-*.yml
